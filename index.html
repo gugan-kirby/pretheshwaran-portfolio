@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pretheshwaran S — .NET Developer</title>
+<meta name="description" content=".NET developer from Puducherry. Two years of C#, ASP.NET Core 8 Web APIs, ASP.NET MVC, Oracle and PostgreSQL at Canwin Technologies. Available to join now.">
+<meta property="og:title" content="Pretheshwaran S — .NET Developer">
+<meta property="og:description" content="C#, ASP.NET Core 8, Oracle, PostgreSQL, React. Available to join now.">
+<meta name="theme-color" content="#ecebe4">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <a class="bar__name" href="#top">pretheshwaran<span>.</span>s</a>
+  <span class="bar__spacer"></span>
+  <span class="bar__status"><span class="dot" aria-hidden="true"></span>Available · no notice period</span>
+  <button class="kbd-btn" type="button" id="cmdk-open" aria-haspopup="dialog">Routes <kbd>⌘K</kbd></button>
+  <a class="bar__cta" href="#hire">Hire me</a>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="name">
+    <dl class="meta fade-in">
+      <div><dt>Role</dt><dd>.NET Developer</dd></div>
+      <div><dt>Base</dt><dd>Puducherry, India</dd></div>
+      <div><dt>Experience</dt><dd>2 yrs · Jan 2025–Dec 2026</dd></div>
+      <div><dt>Open to</dt><dd>Chennai · Bengaluru · Remote</dd></div>
+    </dl>
+
+    <h1 class="name" id="name" aria-label="Pretheshwaran S">
+      <span class="ln"><span>Prethesh</span></span>
+      <span class="ln"><span>waran S<span class="slash">/</span></span></span>
+    </h1>
+
+    <div class="hero__foot">
+      <div class="fade-in">
+        <p class="intro">I write C# for business software: <b>the API, the SQL behind it and the screen in front of it.</b> For two years at Canwin Technologies I worked on an engineering workflow portal, an insurance metadata platform and an LMS.</p>
+        <div class="intro-actions">
+          <a class="btn btn--ink" href="#projects">Read the three projects ↓</a>
+          <a class="btn btn--line" href="files/Pretheshwaran_S_DotNet_Developer_Resume.pdf" download>Résumé.pdf</a>
+        </div>
+      </div>
+
+      <div class="console fade-in" aria-label="A live request to this portfolio's API">
+        <div class="console__req">
+          <span class="method">GET</span>
+          <span class="console__url" id="hero-url">/api/v1/pretheshwaran<span class="q">?fields=summary</span></span>
+          <button class="send" type="button" id="hero-send">Send ↵</button>
+        </div>
+        <div class="console__status" aria-live="polite"><span id="hero-code">—</span><span id="hero-time"></span><span id="hero-size"></span></div>
+        <pre class="console__body" id="hero-body"><span class="caret"></span></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="routes" aria-labelledby="routes-h">
+    <div class="sec-head">
+      <div>
+        <p class="route"><span class="m">GET</span>/api/v1 <span class="code">200</span></p>
+        <h2 id="routes-h">Routes</h2>
+      </div>
+      <p class="lede">This site is laid out like an API, because that is mostly what I build. Every route below is a section of the page. Press ⌘K (Ctrl K on Windows) to jump between them.</p>
+    </div>
+    <ul class="routes">
+      <li><a href="#oeds"><span class="verb">GET</span><span class="path">/projects/oeds-merge</span><span class="desc">Engineering workflow portal · Oracle</span><span class="arrow">→</span></a></li>
+      <li><a href="#agentaux"><span class="verb">GET</span><span class="path">/projects/agentaux-meta</span><span class="desc">Insurance metadata API · PostgreSQL</span><span class="arrow">→</span></a></li>
+      <li><a href="#course"><span class="verb">GET</span><span class="path">/projects/course-builder</span><span class="desc">LMS course editor · React + Node</span><span class="arrow">→</span></a></li>
+      <li><a href="#stack"><span class="verb">GET</span><span class="path">/stack</span><span class="desc">Each tool, and where I used it</span><span class="arrow">→</span></a></li>
+      <li><a href="#log"><span class="verb">GET</span><span class="path">/log</span><span class="desc">Education and work, as a log</span><span class="arrow">→</span></a></li>
+      <li><a href="#hire"><span class="verb post">POST</span><span class="path">/hire</span><span class="desc">Send me a role</span><span class="arrow">→</span></a></li>
+    </ul>
+  </section>
+  <section class="sec" id="projects" aria-label="Projects">
+  <article class="case" id="oeds" aria-labelledby="oeds-h">
+    <div class="case__text">
+      <p class="route"><span class="m">GET</span>/projects/oeds-merge <span class="code">200</span></p>
+      <h2 class="case__title" id="oeds-h">OEDS Merge</h2>
+      <p class="case__kind">An engineering workflow portal where change requests, drawings and timesheets move through approval.</p>
+      <ol class="did"><li><b>Workflow modules</b> for Engineering Change Requests, drawings, timesheets and competency, with dynamic search and CRUD screens and role-based menus.</li><li><b>Oracle data access</b> through Dapper and stored procedures, for search, save, export and attachments.</li><li><b>Reminder emails</b> for timesheets and ECRs, sent by Quartz.NET jobs that run inside a Windows Service.</li><li><b>Files and reports:</b> uploads on local storage and AWS S3, PDF reports and Excel import.</li><li><b>Release and support:</b> UAT to production, then post-release defects traced through ELMAH and log4net.</li></ol>
+      <ul class="tags" aria-label="Stack"><li>ASP.NET MVC 5</li><li>C#</li><li>.NET Framework 4.6.2</li><li>LINQ</li><li>Oracle</li><li>Dapper</li><li>Quartz.NET</li><li>jQuery</li><li>DevExtreme</li><li>AWS S3</li><li>IIS</li></ul>
+    </div>
+    <figure class="flow rv" style="margin:0">
+      <div class="flow__top"><span>how a request moves</span><b>IIS · .NET Framework 4.6.2</b></div>
+      <svg viewBox="0 0 680 380" role="img" aria-label="Diagram: an engineer in the browser calls ASP.NET MVC 5, which reads Oracle through Dapper and stores attachments on AWS S3; a Quartz.NET Windows Service reads Oracle and sends reminder emails over SMTP."><path class="wire" id="oeds-w0" d="M170 67 C215 67 215 67 260 67"/><circle class="pulse" r="3.5"><animateMotion dur="2.20s" begin="0.0s" repeatCount="indefinite" rotate="auto"><mpath href="#oeds-w0"/></animateMotion></circle><path class="wire" id="oeds-w1" d="M340 94 C340 128 340 128 340 163"/><circle class="pulse" r="3.5"><animateMotion dur="2.55s" begin="0.4s" repeatCount="indefinite" rotate="auto"><mpath href="#oeds-w1"/></animateMotion></circle><path class="wire" id="oeds-w2" d="M420 190 C465 190 465 190 510 190"/><circle class="pulse" r="3.5"><animateMotion dur="2.90s" begin="0.8s" repeatCount="indefinite" rotate="auto"><mpath href="#oeds-w2"/></animateMotion></circle><path class="wire" id="oeds-w3" d="M420 67 C465 67 465 67 510 67"/><circle class="pulse alt" r="3.5"><animateMotion dur="2.20s" begin="1.2s" repeatCount="indefinite" rotate="auto"><mpath href="#oeds-w3"/></animateMotion></circle><path class="wire" id="oeds-w4" d="M170 313 C215 313 215 190 260 190"/><circle class="pulse alt" r="3.5"><animateMotion dur="2.55s" begin="1.6s" repeatCount="indefinite" rotate="auto"><mpath href="#oeds-w4"/></animateMotion></circle><path class="wire" id="oeds-w5" d="M170 313 C340 313 340 313 510 313"/><circle class="pulse alt" r="3.5"><animateMotion dur="2.90s" begin="2.0s" repeatCount="indefinite" rotate="auto"><mpath href="#oeds-w5"/></animateMotion></circle><g class="node"><rect x="10" y="40" width="160" height="54" rx="7"/><text x="22" y="63">Engineer</text><text class="sub" x="22" y="81">browser, by role</text></g><g class="node hot"><rect x="260" y="40" width="160" height="54" rx="7"/><text x="272" y="63">ASP.NET MVC 5</text><text class="sub" x="272" y="81">controllers + views</text></g><g class="node"><rect x="260" y="163" width="160" height="54" rx="7"/><text x="272" y="186">Dapper</text><text class="sub" x="272" y="204">stored procedures</text></g><g class="node"><rect x="510" y="163" width="160" height="54" rx="7"/><text x="522" y="186">Oracle</text><text class="sub" x="522" y="204">ECR · drawings</text></g><g class="node"><rect x="510" y="40" width="160" height="54" rx="7"/><text x="522" y="63">AWS S3</text><text class="sub" x="522" y="81">attachments</text></g><g class="node hot"><rect x="10" y="286" width="160" height="54" rx="7"/><text x="22" y="309">Quartz.NET</text><text class="sub" x="22" y="327">Windows Service</text></g><g class="node"><rect x="510" y="286" width="160" height="54" rx="7"/><text x="522" y="309">SMTP</text><text class="sub" x="522" y="327">reminder emails</text></g></svg>
+      <figcaption class="flow__note"><span>●</span> user requests &nbsp; <span style="color:var(--signal)">●</span> files and scheduled jobs</figcaption>
+    </figure>
+  </article>
+  <article class="case" id="agentaux" aria-labelledby="agentaux-h">
+    <div class="case__text">
+      <p class="route"><span class="m">GET</span>/projects/agentaux-meta <span class="code">200</span></p>
+      <h2 class="case__title" id="agentaux-h">agentAUX Meta</h2>
+      <p class="case__kind">Insurance metadata administration, and the pipeline that turns it into offline databases for a mobile app.</p>
+      <ol class="did"><li><b>Admin portal</b> screens for users, roles, menus and the insurance metadata itself: policies, premiums, zones, coverages and add-ons.</li><li><b>JWT-secured ASP.NET Core 8 Web APIs</b> for metadata ingestion, policy and premium processing, and file-status tracking.</li><li><b>Mobile database export:</b> PostgreSQL-to-SQLite pipelines that build one offline database per product for the mobile app.</li><li><b>Jobs and storage:</b> scheduled SMTP email jobs and file storage on local disk and AWS S3. I also owned testing and deployment support.</li></ol>
+      <ul class="tags" aria-label="Stack"><li>ASP.NET Core 8 Web API</li><li>ASP.NET MVC 5</li><li>C#</li><li>PostgreSQL</li><li>Npgsql</li><li>Dapper</li><li>SQLite</li><li>JWT</li><li>Quartz.NET</li><li>AWS S3</li></ul>
+    </div>
+    <figure class="flow rv" style="margin:0">
+      <div class="flow__top"><span>from admin screen to phone</span><b>.NET 8 · PostgreSQL</b></div>
+      <svg viewBox="0 0 680 380" role="img" aria-label="Diagram: the admin portal calls a JWT-secured ASP.NET Core 8 Web API that writes to PostgreSQL; an export job turns PostgreSQL data into one SQLite database per product, which the mobile app uses offline."><path class="wire" id="agentaux-w0" d="M170 67 C215 67 215 67 260 67"/><circle class="pulse" r="3.5"><animateMotion dur="2.20s" begin="0.0s" repeatCount="indefinite" rotate="auto"><mpath href="#agentaux-w0"/></animateMotion></circle><path class="wire" id="agentaux-w1" d="M420 67 C465 67 465 67 510 67"/><circle class="pulse" r="3.5"><animateMotion dur="2.55s" begin="0.4s" repeatCount="indefinite" rotate="auto"><mpath href="#agentaux-w1"/></animateMotion></circle><path class="wire" id="agentaux-w2" d="M590 94 C590 128 590 128 590 163"/><circle class="pulse alt" r="3.5"><animateMotion dur="2.90s" begin="0.8s" repeatCount="indefinite" rotate="auto"><mpath href="#agentaux-w2"/></animateMotion></circle><path class="wire" id="agentaux-w3" d="M510 190 C465 190 465 190 420 190"/><circle class="pulse alt" r="3.5"><animateMotion dur="2.20s" begin="1.2s" repeatCount="indefinite" rotate="auto"><mpath href="#agentaux-w3"/></animateMotion></circle><path class="wire" id="agentaux-w4" d="M260 190 C215 190 215 190 170 190"/><circle class="pulse alt" r="3.5"><animateMotion dur="2.55s" begin="1.6s" repeatCount="indefinite" rotate="auto"><mpath href="#agentaux-w4"/></animateMotion></circle><path class="wire" id="agentaux-w5" d="M340 94 C340 190 340 190 340 286"/><circle class="pulse" r="3.5"><animateMotion dur="2.90s" begin="2.0s" repeatCount="indefinite" rotate="auto"><mpath href="#agentaux-w5"/></animateMotion></circle><g class="node"><rect x="10" y="40" width="160" height="54" rx="7"/><text x="22" y="63">Admin portal</text><text class="sub" x="22" y="81">MVC 5 · roles</text></g><g class="node hot"><rect x="260" y="40" width="160" height="54" rx="7"/><text x="272" y="63">Core 8 Web API</text><text class="sub" x="272" y="81">JWT bearer</text></g><g class="node"><rect x="510" y="40" width="160" height="54" rx="7"/><text x="522" y="63">PostgreSQL</text><text class="sub" x="522" y="81">Npgsql + Dapper</text></g><g class="node hot"><rect x="510" y="163" width="160" height="54" rx="7"/><text x="522" y="186">Export job</text><text class="sub" x="522" y="204">PostgreSQL → SQLite</text></g><g class="node"><rect x="260" y="163" width="160" height="54" rx="7"/><text x="272" y="186">SQLite</text><text class="sub" x="272" y="204">one per product</text></g><g class="node"><rect x="10" y="163" width="160" height="54" rx="7"/><text x="22" y="186">Mobile app</text><text class="sub" x="22" y="204">works offline</text></g><g class="node"><rect x="260" y="286" width="160" height="54" rx="7"/><text x="272" y="309">SMTP + S3</text><text class="sub" x="272" y="327">jobs · files</text></g></svg>
+      <figcaption class="flow__note"><span>●</span> API traffic &nbsp; <span style="color:var(--signal)">●</span> the offline export</figcaption>
+    </figure>
+  </article>
+  <article class="case" id="course" aria-labelledby="course-h">
+    <div class="case__text">
+      <p class="route"><span class="m">GET</span>/projects/course-builder <span class="code">200</span></p>
+      <h2 class="case__title" id="course-h">Course Builder</h2>
+      <p class="case__kind">A platform for writing courses (slides, quizzes and media) and delivering them to trainees with progress and certificates.</p>
+      <ol class="did"><li><b>Course editor and player</b> in React 18, TypeScript and MUI: slides, quizzes, media, preview and play.</li><li><b>REST APIs</b> in Express.js and MongoDB for courses, progress, users and roles, organizations, certificates and results.</li><li><b>Integrations:</b> media on Azure Blob Storage, certificate PDFs made with Puppeteer, completion emails through Nodemailer.</li><li><b>Auth and admin:</b> JWT sign-in, SSO from the CRM ticket system, and admin modules for trainee groups, email settings and reports.</li></ol>
+      <ul class="tags" aria-label="Stack"><li>React 18</li><li>TypeScript</li><li>Vite</li><li>MUI</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>Azure Blob</li><li>JWT</li><li>Puppeteer</li><li>Nodemailer</li></ul>
+    </div>
+    <figure class="flow rv" style="margin:0">
+      <div class="flow__top"><span>author → trainee</span><b>React 18 · Express · MongoDB</b></div>
+      <svg viewBox="0 0 680 380" role="img" aria-label="Diagram: the React course editor and player call an Express API secured with JWT, which stores data in MongoDB and media on Azure Blob, makes certificate PDFs with Puppeteer and sends completion emails with Nodemailer."><path class="wire" id="course-w0" d="M170 67 C215 67 215 67 260 67"/><circle class="pulse" r="3.5"><animateMotion dur="2.20s" begin="0.0s" repeatCount="indefinite" rotate="auto"><mpath href="#course-w0"/></animateMotion></circle><path class="wire" id="course-w1" d="M420 67 C465 67 465 67 510 67"/><circle class="pulse" r="3.5"><animateMotion dur="2.55s" begin="0.4s" repeatCount="indefinite" rotate="auto"><mpath href="#course-w1"/></animateMotion></circle><path class="wire" id="course-w2" d="M420 67 C465 67 465 190 510 190"/><circle class="pulse alt" r="3.5"><animateMotion dur="2.90s" begin="0.8s" repeatCount="indefinite" rotate="auto"><mpath href="#course-w2"/></animateMotion></circle><path class="wire" id="course-w3" d="M170 190 C215 190 215 67 260 67"/><circle class="pulse" r="3.5"><animateMotion dur="2.20s" begin="1.2s" repeatCount="indefinite" rotate="auto"><mpath href="#course-w3"/></animateMotion></circle><path class="wire" id="course-w4" d="M340 94 C340 190 340 190 340 286"/><circle class="pulse alt" r="3.5"><animateMotion dur="2.55s" begin="1.6s" repeatCount="indefinite" rotate="auto"><mpath href="#course-w4"/></animateMotion></circle><path class="wire" id="course-w5" d="M420 313 C465 313 465 313 510 313"/><circle class="pulse alt" r="3.5"><animateMotion dur="2.90s" begin="2.0s" repeatCount="indefinite" rotate="auto"><mpath href="#course-w5"/></animateMotion></circle><g class="node hot"><rect x="10" y="40" width="160" height="54" rx="7"/><text x="22" y="63">Course editor</text><text class="sub" x="22" y="81">React + MUI</text></g><g class="node"><rect x="260" y="40" width="160" height="54" rx="7"/><text x="272" y="63">Express API</text><text class="sub" x="272" y="81">JWT · SSO</text></g><g class="node"><rect x="510" y="40" width="160" height="54" rx="7"/><text x="522" y="63">MongoDB</text><text class="sub" x="522" y="81">courses · progress</text></g><g class="node"><rect x="510" y="163" width="160" height="54" rx="7"/><text x="522" y="186">Azure Blob</text><text class="sub" x="522" y="204">slides · media</text></g><g class="node"><rect x="10" y="163" width="160" height="54" rx="7"/><text x="22" y="186">Course player</text><text class="sub" x="22" y="204">trainee view</text></g><g class="node hot"><rect x="260" y="286" width="160" height="54" rx="7"/><text x="272" y="309">Puppeteer</text><text class="sub" x="272" y="327">certificate PDF</text></g><g class="node"><rect x="510" y="286" width="160" height="54" rx="7"/><text x="522" y="309">Nodemailer</text><text class="sub" x="522" y="327">completion email</text></g></svg>
+      <figcaption class="flow__note"><span>●</span> app requests &nbsp; <span style="color:var(--signal)">●</span> media, PDFs and email</figcaption>
+    </figure>
+  </article>
+  </section>
+  <section class="sec" id="stack" aria-labelledby="stack-h">
+    <div class="sec-head">
+      <div>
+        <p class="route"><span class="m">GET</span>/stack <span class="code">200</span></p>
+        <h2 id="stack-h">Stack, with receipts</h2>
+      </div>
+      <p class="lede">I left out the logo wall. Each row names a tool and where I actually used it.</p>
+    </div>
+    <table class="stack rv">
+      <thead><tr><th scope="col">Tool</th><th scope="col">Where I used it</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">C# · LINQ</th><td class="where">Every .NET project: <b>OEDS Merge</b> and <b>agentAUX Meta</b></td></tr>
+        <tr><th scope="row">ASP.NET Core 8 Web API</th><td class="where"><b>agentAUX Meta</b>: JWT-secured APIs for metadata ingestion, premiums and file status</td></tr>
+        <tr><th scope="row">ASP.NET MVC 5</th><td class="where"><b>OEDS Merge</b> workflow screens, <b>agentAUX Meta</b> admin portal (.NET Framework 4.6.2)</td></tr>
+        <tr><th scope="row">Dapper · ADO.NET</th><td class="where">Stored procedures on <b>Oracle</b> (OEDS Merge), Npgsql on <b>PostgreSQL</b> (agentAUX Meta)</td></tr>
+        <tr><th scope="row">SQLite</th><td class="where">The offline database the <b>agentAUX Meta</b> mobile app reads, one file per product</td></tr>
+        <tr><th scope="row">Quartz.NET</th><td class="where">Reminder emails as a Windows Service (<b>OEDS</b>), scheduled SMTP jobs (<b>agentAUX</b>)</td></tr>
+        <tr><th scope="row">JWT · RBAC · SSO</th><td class="where">Role-based menus and APIs in all three; SSO from the CRM ticket system in <b>Course Builder</b></td></tr>
+        <tr><th scope="row">React 18 · TypeScript</th><td class="where"><b>Course Builder</b> editor and player, with MUI and Vite</td></tr>
+        <tr><th scope="row">Node.js · Express · MongoDB</th><td class="where"><b>Course Builder</b> APIs for courses, progress, certificates and results</td></tr>
+        <tr><th scope="row">AWS S3 · Azure Blob</th><td class="where">Attachments on S3 (<b>OEDS</b>, <b>agentAUX</b>), course media on Azure Blob (<b>Course Builder</b>)</td></tr>
+        <tr><th scope="row">IIS · ELMAH · log4net</th><td class="where">Deploying the MVC apps and tracing post-release defects</td></tr>
+        <tr><th scope="row">jQuery · DevExtreme</th><td class="where">Grids and forms on the <b>OEDS Merge</b> screens</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="sec" id="log" aria-labelledby="log-h">
+    <div class="sec-head">
+      <div>
+        <p class="route"><span class="m">GET</span>/log?order=asc <span class="code">200</span></p>
+        <h2 id="log-h">The log so far</h2>
+      </div>
+      <p class="lede">Six years in six lines. The last line is still open.</p>
+    </div>
+    <div class="log" id="log-box">
+      <p><time>2020</time><span class="lvl">INFO</span><span>Started B.Tech, Information Technology at Raak College of Engineering and Technology, Puducherry</span></p>
+      <p><time>college</time><span class="lvl">INFO</span><span>Built a GRU neural network that detects DDoS flood attacks in SDN traffic</span></p>
+      <p><time>college</time><span class="lvl">INFO</span><span>Built a face recognition attendance system</span></p>
+      <p><time>2024</time><span class="lvl ok">DONE</span><span>Graduated with a CGPA of 8.30</span></p>
+      <p><time>2025-01</time><span class="lvl ok">START</span><span>Joined Canwin Technologies as a .NET Developer: OEDS Merge, agentAUX Meta, Course Builder</span></p>
+      <p><time>2026-12-01</time><span class="lvl">INFO</span><span>Relieved from Canwin. Notice period: none</span></p>
+      <p class="wait-line"><time>next</time><span class="lvl wait">WAIT</span><span>Your team? <span>POST /hire ↓</span></span></p>
+    </div>
+  </section>
+
+  <section class="sec" id="hire" aria-labelledby="hire-h">
+    <div class="sec-head">
+      <div>
+        <p class="route"><span class="m" style="color:var(--signal)">POST</span>/hire</p>
+        <h2 id="hire-h">Send me a role</h2>
+      </div>
+      <p class="lede">Fill in the request body and press Send. It opens your mail app with the email already written.</p>
+    </div>
+    <div class="hire">
+      <form id="hire-form" novalidate>
+        <div class="console__req">
+          <span class="method method--post" style="color:var(--signal)">POST</span>
+          <span class="console__url">/api/v1/pretheshwaran/hire</span>
+          <button class="send" type="submit">Send ↵</button>
+        </div>
+        <div class="json">
+          <div class="p">{</div>
+          <label><span><span class="k">"company"</span><span class="p">:</span></span><input name="company" autocomplete="organization" placeholder="&quot;Your company&quot;"></label>
+          <label><span><span class="k">"role"</span><span class="p">:</span></span><input name="role" placeholder="&quot;.NET Developer&quot;"></label>
+          <label><span><span class="k">"location"</span><span class="p">:</span></span><input name="location" placeholder="&quot;Chennai / Bengaluru / Remote&quot;"></label>
+          <label><span><span class="k">"message"</span><span class="p">:</span></span><textarea name="message" placeholder="&quot;A line about the team and the work&quot;"></textarea></label>
+          <div class="p">}</div>
+        </div>
+        <p class="resp" id="hire-resp" role="status">Response will appear here.</p>
+      </form>
+      <ul class="contact">
+        <li><a href="mailto:eshwaran1892@gmail.com">eshwaran1892@gmail.com <small>email</small></a></li>
+        <li><a href="tel:+918270550683">+91 82705 50683 <small>phone</small></a></li>
+        <li><a href="https://www.linkedin.com/in/pretheshwarans2003" target="_blank" rel="noopener">in/pretheshwarans2003 <small>LinkedIn ↗</small></a></li>
+        <li><a href="files/Pretheshwaran_S_DotNet_Developer_Resume.pdf" download>Résumé, one page <small>PDF ↓</small></a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+<footer>
+  <p class="big-ok" aria-hidden="true">200 OK<span>.</span></p>
+  <div class="foot">
+    <span>© 2026 Pretheshwaran S · Puducherry</span>
+    <span>Built with HTML, CSS and a little JavaScript</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<div class="cmdk" id="cmdk" role="dialog" aria-modal="true" aria-label="Jump to a route">
+  <div class="cmdk__box">
+    <input id="cmdk-q" type="text" placeholder="Type a route… e.g. stack" autocomplete="off" aria-label="Filter routes">
+    <ul id="cmdk-list"></ul>
+  </div>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
